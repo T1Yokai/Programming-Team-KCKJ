@@ -1,4 +1,4 @@
-# Performers
+# Performers - Author : Kai Quitco
 performers = [
     {
         "id": 1,
