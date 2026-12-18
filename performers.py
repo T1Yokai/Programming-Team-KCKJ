@@ -1,4 +1,4 @@
-# Performer Management
+# Performer Management - Author: Kai Quitco
 # Music Festival Management System
 # ===================================================
 
